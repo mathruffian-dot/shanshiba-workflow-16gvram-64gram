@@ -101,6 +101,7 @@ docs/
   05_agent協作與知識庫.md   讓 AI agent 長期接手的做法
   06_安裝.md                環境、模型、資料夾慣例
   07_本地角色與首幀.md      不用雲端：Qwen 做角色與首幀（兩種做法）
+  08_試剪與交付分流.md      集中找錯、局部複查、母片自審與交付
   hardware.md               ⭐ 你這個硬體版本：模型組合、啟動參數、實測數據、風險
 tools/                      全域工具（放到 C:\AI\tools）
   h3_shot.py ⭐             分鏡 JSON → 官方格式提示詞 → 格式檢查 → H3 生成
@@ -150,6 +151,8 @@ configs/profile.cmd         這個硬體版本的環境變數
 **最快的做法：複製 [`pipeline/template_local/`](pipeline/template_local/README.md)，只改 `film.json`**，`make_film.py` 會把上面 2–10 步全部做完（已附一支 7 鏡範例片的設定，從零重跑驗證過）。`pipeline/demo_local/` 是 4 鏡的最小安裝驗證；`pipeline/example_D-7/` 是原頻道一支 120 秒成片的完整腳本，可參考剪接與自審寫法，但它用雲端 Image 2.5 首幀和舊配音流程，**不能直接照跑**。
 
 建議讓 AI agent 來跑：把 [agent/CLAUDE.md範本.md](agent/CLAUDE.md範本.md) 放進專案根目錄，它會照規則做、自審、寫紀錄。
+
+若將範本複製到另一個專案，請一併保留根目錄下的 `docs/`，讓範本能找到[試剪與交付分流](docs/08_試剪與交付分流.md)及其他指南。
 
 ## 5. 最重要的十條經驗
 
